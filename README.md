@@ -318,6 +318,7 @@ Tools
 * [BioPython](http://biopython.org/wiki/Main_Page), Python libraries that implement a rich set of modules to handle wide class of biological computations
 * [SciFeeds](https://scifeeds.com/), Aggregates science mentioned in articles, social media, and news media to help identify important scientific advances
 * [Linuxbrew](http://linuxbrew.sh/), port of Homebrew, a Mac OS package manager, for Linux
+* [Scivra](https://scivra.com), 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo)
 
 Journals
 --------
